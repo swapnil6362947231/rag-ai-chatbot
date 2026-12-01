@@ -1,0 +1,7 @@
+Python is a high-level, interpreted programming language.
+
+It is easy to learn and understand.
+
+Python was created by Guido van Rossum.
+
+Python is used in AI, Machine Learning, Data Science, Web Development and Automation.
