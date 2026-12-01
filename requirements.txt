@@ -1,0 +1,12 @@
+streamlit
+langchain==1.4.10
+langchain-core==1.7.7
+langchain-community
+langchain-openai
+langchain-ollama
+langchain-chroma
+langchain-groq
+langchain-text-splitters
+python-dotenv
+beautifulsoup4
+bs4
